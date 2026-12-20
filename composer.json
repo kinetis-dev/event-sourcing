@@ -10,19 +10,19 @@
     ],
     "require": {
         "php": ">=8.5 <8.7",
-        "kinetis/framework": "dev-main",
-        "kinetis/persistence": "dev-main",
-        "kinetis/database-bridge": "dev-main",
+        "kinetis/framework": "^1.38.1",
+        "kinetis/persistence": "^1.9.1",
+        "kinetis/database-bridge": "^1.7.1",
         "eventsauce/clock": "^1.2.2",
         "eventsauce/eventsauce": "^3.9.1"
     },
     "require-dev": {
         "infection/infection": "^0.35.16",
-        "kinetis/migrations": "dev-main",
-        "kinetis/orm": "dev-main",
-        "kinetis/query-builder": "dev-main",
-        "kinetis/queue": "dev-main",
-        "kinetis/queue-sql": "dev-main",
+        "kinetis/migrations": "^1.6.1",
+        "kinetis/orm": "^1.19.1",
+        "kinetis/query-builder": "^1.9.1",
+        "kinetis/queue": "^1.11.1",
+        "kinetis/queue-sql": "^1.8.1",
         "phpstan/phpstan": "^2.4.0",
         "phpunit/phpunit": "^13.5.4",
         "vimeo/psalm": "^7.45.1"
@@ -45,40 +45,6 @@
             "bootstrap": "Kinetis\\EventSourcing\\PackageBootstrap"
         }
     },
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../queue"
-        },
-        {
-            "type": "path",
-            "url": "../queue-sql"
-        },
-        {
-            "type": "path",
-            "url": "../query-builder"
-        },
-        {
-            "type": "path",
-            "url": "../orm"
-        },
-        {
-            "type": "path",
-            "url": "../migrations"
-        },
-        {
-            "type": "path",
-            "url": "../framework"
-        },
-        {
-            "type": "path",
-            "url": "../persistence"
-        },
-        {
-            "type": "path",
-            "url": "../database-bridge"
-        }
-    ],
     "config": {
         "sort-packages": true,
         "allow-plugins": {
